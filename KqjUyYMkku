@@ -1,0 +1,23 @@
+import random
+
+# generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# sort the list in ascending order
+sorted_list = sorted(random_list)
+
+# print the sorted list
+print(sorted_list)
+
+# generate a random password with length between 8 and 12 characters
+password_length = random.randint(8, 12)
+password = ''.join(random.choices('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*', k=password_length))
+
+# print the random password
+print(password)
+
+# create a dictionary with random keys and values
+random_dict = {random.choice(['key1', 'key2', 'key3']): random.randint(1, 10) for _ in range(5)}
+
+# print the dictionary
+print(random_dict)
